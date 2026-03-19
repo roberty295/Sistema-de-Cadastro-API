@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sistema de Cadastro de Usuários</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="app-header glass">
+      <div class="title-wrap">
+        <h1>Sistema de Cadastro</h1>
+        <p class="subtitle">Dark glass • LocalStorage • Export/Import</p>
+      </div>
+      <div class="header-actions">
+        <button id="btnTema" class="btn btn-ghost" type="button" aria-pressed="true">Tema</button>
+        <button id="btnExportar" class="btn btn-ghost" type="button">Exportar</button>
+        <label class="btn btn-ghost btn-file" for="importFile">Importar</label>
+        <input id="importFile" type="file" accept="application/json" hidden />
+      </div>
+    </header>
+
+    <!-- FORMULÁRIO DE CADASTRO -->
+    <main class="grid">
+      <section class="card glass">
+        <div class="card-head">
+          <h2>Cadastrar / Editar</h2>
+          <span class="chip" id="modoEdicao" hidden>Editando</span>
+        </div>
+
+        <form id="formCadastro" class="stack">
+          <input type="hidden" id="userId" />
+
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="Ex: Maria Silva" required minlength="3" autocomplete="name"/>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="exemplo@dominio.com" required autocomplete="email"/>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="senha">Senha</label>
+              <input type="password" id="senha" placeholder="Mínimo 6 caracteres" required minlength="6" autocomplete="new-password"/>
+            </div>
+            <div class="form-group">
+              <label for="cargo">Cargo</label>
+              <select id="cargo" required>
+                <option value="Usuário">Usuário</option>
+                <option value="Admin">Admin</option>
+                <option value="Suporte">Suporte</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="status">Status</label>
+              <select id="status" required>
+                <option value="Ativo">Ativo</option>
+                <option value="Inativo">Inativo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone (opcional)</label>
+              <input type="tel" id="telefone" placeholder="(11) 99999-9999" inputmode="tel" autocomplete="tel"/>
+            </div>
+          </div>
+
+          <div class="actions-row">
+            <button id="btnSalvar" class="btn btn-primary" type="submit">Salvar</button>
+            <button id="btnCancelarEdicao" class="btn btn-ghost" type="button" hidden>Cancelar</button>
+          </div>
+        </form>
+
+        <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+      </section>
+
+    <!-- LISTA DE USUÁRIOS CADASTRADOS -->
+      <section class="card glass">
+        <div class="card-head">
+          <h2>Usuários</h2>
+          <div class="quick-stats">
+            <span class="stat"><b id="statTotal">0</b><small>Total</small></span>
+            <span class="stat"><b id="statAtivos">0</b><small>Ativos</small></span>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="search">
+            <input id="busca" type="search" placeholder="Buscar por nome ou e-mail..." />
+          </div>
+          <select id="filtroStatus" class="select-compact" aria-label="Filtrar por status">
+            <option value="Todos">Todos</option>
+            <option value="Ativo">Ativo</option>
+            <option value="Inativo">Inativo</option>
+          </select>
+          <select id="ordem" class="select-compact" aria-label="Ordenar">
+            <option value="recentes">Recentes</option>
+            <option value="nome">Nome</option>
+            <option value="email">E-mail</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table id="tabelaUsuarios">
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>E-mail</th>
+                <th>Cargo</th>
+                <th>Status</th>
+                <th>Criado em</th>
+                <th class="th-actions">Ações</th>
+              </tr>
+            </thead>
+            <tbody id="corpoTabela"></tbody>
+          </table>
+        </div>
+
+        <p id="semUsuarios" class="empty">Nenhum usuário cadastrado ainda.</p>
+
+        <div class="danger-zone">
+          <button id="limparTudo" class="btn btn-danger" type="button">Limpar todos os cadastros</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

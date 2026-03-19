@@ -1,0 +1,35 @@
+{"sessionId":"8114d0","location":"script.js:1","message":"script.js carregado para verificar hipótese de JS não executando","data":{"hypothesisId":"H3","hasDOM":true},"runId":"initial","timestamp":1773804395346}
+{"sessionId":"8114d0","location":"script.js:25","message":"iniciando app (captura de elementos principais)","data":{"hypothesisId":"H1","ids":["formCadastro","corpoTabela","mensagem","limparTudo","busca","filtroStatus","ordem","btnTema","btnExportar","importFile","btnCancelarEdicao","modoEdicao"],"present":{"formCadastro":true,"corpoTabela":true,"mensagem":true,"limparTudo":true,"busca":true,"filtroStatus":true,"ordem":true,"btnTema":true,"btnExportar":true,"importFile":true,"btnCancelarEdicao":true,"modoEdicao":true}},"runId":"initial","timestamp":1773804395350}
+{"sessionId":"8114d0","location":"script.js:160","message":"render concluído","data":{"hypothesisId":"H2","total":0,"shown":0},"runId":"initial","timestamp":1773804395443}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"dark","to":"violet"},"runId":"initial","timestamp":1773804405132}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"violet","to":"emerald"},"runId":"initial","timestamp":1773804406973}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"emerald","to":"sunset"},"runId":"initial","timestamp":1773804408079}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"sunset","to":"light"},"runId":"initial","timestamp":1773804409513}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"light","to":"dark"},"runId":"initial","timestamp":1773804411030}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"dark","to":"violet"},"runId":"initial","timestamp":1773804412019}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"violet","to":"emerald"},"runId":"initial","timestamp":1773804412858}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"emerald","to":"sunset"},"runId":"initial","timestamp":1773804413680}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"sunset","to":"light"},"runId":"initial","timestamp":1773804414947}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"light","to":"dark"},"runId":"initial","timestamp":1773804417100}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"dark","to":"violet"},"runId":"initial","timestamp":1773804430112}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"violet","to":"emerald"},"runId":"initial","timestamp":1773804431350}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"emerald","to":"sunset"},"runId":"initial","timestamp":1773804432233}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"sunset","to":"light"},"runId":"initial","timestamp":1773804435434}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"light","to":"dark"},"runId":"initial","timestamp":1773804436335}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"dark","to":"violet"},"runId":"initial","timestamp":1773804437368}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"violet","to":"emerald"},"runId":"initial","timestamp":1773804437782}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"emerald","to":"sunset"},"runId":"initial","timestamp":1773804438652}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"sunset","to":"light"},"runId":"initial","timestamp":1773804442380}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"light","to":"dark"},"runId":"initial","timestamp":1773804443319}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"dark","to":"violet"},"runId":"initial","timestamp":1773804446414}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"violet","to":"emerald"},"runId":"initial","timestamp":1773804447220}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"emerald","to":"sunset"},"runId":"initial","timestamp":1773804448304}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"sunset","to":"light"},"runId":"initial","timestamp":1773804450816}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"light","to":"dark"},"runId":"initial","timestamp":1773804456849}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"dark","to":"violet"},"runId":"initial","timestamp":1773804484055}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"violet","to":"emerald"},"runId":"initial","timestamp":1773804485061}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"emerald","to":"sunset"},"runId":"initial","timestamp":1773804485569}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"sunset","to":"light"},"runId":"initial","timestamp":1773804486222}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"light","to":"dark"},"runId":"initial","timestamp":1773804487061}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"dark","to":"violet"},"runId":"initial","timestamp":1773804488294}
+{"sessionId":"8114d0","location":"script.js:toggleTheme","message":"tema alternado","data":{"hypothesisId":"H5","from":"violet","to":"emerald"},"runId":"initial","timestamp":1773804489195}
